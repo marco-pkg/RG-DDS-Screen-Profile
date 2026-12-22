@@ -19,8 +19,9 @@ Note: The script needs to be run every time the handheld is rebooted. I'm lookin
 4) Tap on the play icon near the script
 
 
-**Before/After **
-Comparison between the cool color adjustment in the system settings and the tailor made profile. Photos shot with an iPhone, just for reference. T 
+**Before/After**
+
+Comparison between the cool color adjustment in the system settings and the tailor made profile. Photos shot with an iPhone, just for reference.
 
 **Before**
 ![Before_Icons.png](Before/Before_Icons.png)
